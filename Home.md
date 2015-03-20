@@ -1,9 +1,9 @@
 Welcome to the examprep wiki!
 
-Purpose  
+**Purpose ** 
 provides a platform for user to improve his/her skills on various Software Engineering streams.
 
-Highlights
+**Highlights**
 
 1.) A user can take practice tests, 15-mins, 35-mins and 1 hour tests on his selected streams.  
 2.) Questions from selected streams will be randomly selected form corresponding Question banks.   
