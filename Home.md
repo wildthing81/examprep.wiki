@@ -1,5 +1,7 @@
 Welcome to the examprep wiki!
 
+Purpose
+provides a platform for user to improve his/her skills on various Software Engineering streams.
 
 Highlights
 
